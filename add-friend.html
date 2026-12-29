@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Friend — Books - Offline E-Reader</title>
+  <style>
+    :root {
+      --bg: #0f0e0d;
+      --card: #1a1816;
+      --border: #2c2824;
+      --text: #f3efe9;
+      --muted: #b0a89f;
+      --accent: #d97757;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #faf7f2;
+        --card: #ffffff;
+        --border: #e6dfd5;
+        --text: #1c1917;
+        --muted: #5c544d;
+        --accent: #c25937;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      max-width: 420px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      text-align: center;
+    }
+    img {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.45rem; }
+    p { margin: 0 0 18px; color: var(--muted); font-size: 0.94rem; line-height: 1.5; }
+    .code {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px 16px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .small { font-size: 0.84rem; margin-top: 10px; color: var(--muted); }
+    .small a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="assets/app_logo.png" alt="Books logo" />
+    <h1>Add Friend on Books</h1>
+    <p>Open this invite directly in <strong>Books - Offline E-Reader</strong> to see your friend online and nudge them while reading.</p>
+    <div id="codeBox" class="code">--------</div>
+    <a id="openBtn" class="btn primary" href="books://add-friend">Open in Books</a>
+    <button id="copyBtn" class="btn" type="button">Copy Friend Code</button>
+    <p class="small">
+      Don't have Books yet?
+      <a href="https://drive.google.com/uc?export=download&amp;id=1b0xSkfLSLcjmZAEo-EpkoQEVXrbEoXev">Download the latest APK</a>
+    </p>
+  </div>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const raw = (params.get('code') || '').trim().toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const codeBox = document.getElementById('codeBox');
+    const openBtn = document.getElementById('openBtn');
+    const copyBtn = document.getElementById('copyBtn');
+    if (raw) {
+      codeBox.textContent = raw;
+      const appUrl = 'books://add-friend?code=' + encodeURIComponent(raw);
+      openBtn.href = appUrl;
+      copyBtn.addEventListener('click', () => {
+        navigator.clipboard?.writeText(raw);
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => (copyBtn.textContent = 'Copy Friend Code'), 1800);
+      });
+      // Attempt automatic handoff to Books app
+      setTimeout(() => { window.location.href = appUrl; }, 250);
+    } else {
+      codeBox.textContent = 'NO CODE';
+    }
+  </script>
+</body>
+</html>
