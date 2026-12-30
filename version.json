@@ -1,9 +1,14 @@
 {
-  "version": "1.5.0",
-  "buildNumber": 45,
+  "version": "1.5.1",
+  "buildNumber": 46,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Reordered Library tabs to Book-Shelf | Library | Friends (Library centered).\n• Exact word lookup on long-press in the Reader.\n• Smart Update Changelog shows the last 1, 2, or up to 3 pending versions.\n• Natural Read Aloud voices: Voice Picker, Pitch slider, Preview button & sentence pauses.",
+  "notes": "• Built-in PDF Reader (0 MB bloat) matching Books style: themes, Auto-night, Draw & Highlight, bookmarks, pinch-to-zoom & progress sync.\n• Android Home Screen Widget: Continue Reading card with your last book & live progress bar.",
   "recentReleases": [
+    {
+      "version": "1.5.1",
+      "buildNumber": 46,
+      "notes": "• Built-in PDF Reader (0 MB bloat) matching Books style: themes, Auto-night, Draw & Highlight, bookmarks, pinch-to-zoom & progress sync.\n• Android Home Screen Widget: Continue Reading card with your last book & live progress bar."
+    },
     {
       "version": "1.5.0",
       "buildNumber": 45,
@@ -18,11 +23,6 @@
       "version": "1.4.2",
       "buildNumber": 43,
       "notes": "• Fixed \"Sign-in was canceled.\" error when connecting Friends after Drive login.\n• Public APK downloads & in-app updates now serve from GitHub Releases."
-    },
-    {
-      "version": "1.4.1",
-      "buildNumber": 42,
-      "notes": "• What's New card in the Update popup and after updating.\n• Inside-the-Reader spotlight tour.\n• Reading Stats & Daily Streak card in Profile & Sync."
     }
   ]
 }
