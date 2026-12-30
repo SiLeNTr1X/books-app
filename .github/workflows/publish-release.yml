@@ -36,13 +36,20 @@ jobs:
         env:
           DRIVE_ID: ${{ inputs.drive_file_id }}
         run: |
-          python3 -m pip install -q gdown
-          gdown "https://drive.google.com/uc?id=${DRIVE_ID}" -O Books-release.apk
+          set -e
+          URL="https://drive.usercontent.google.com/download?id=${DRIVE_ID}&export=download&confirm=t"
+          curl -fSL --retry 3 --retry-delay 3 "$URL" -o Books-release.apk || true
+          SIZE=$(stat -c%s Books-release.apk 2>/dev/null || echo 0)
+          if [ "$SIZE" -lt 10000000 ]; then
+            echo "Direct curl got ${SIZE} bytes, falling back to gdown..."
+            python3 -m pip install -q --break-system-packages gdown || python3 -m pip install -q gdown
+            gdown --id "$DRIVE_ID" -O Books-release.apk
+            SIZE=$(stat -c%s Books-release.apk 2>/dev/null || echo 0)
+          fi
           ls -lh Books-release.apk
-          test -s Books-release.apk
-          SIZE=$(stat -c%s Books-release.apk)
           if [ "$SIZE" -lt 10000000 ]; then
             echo "Downloaded file is unexpectedly small (${SIZE} bytes)"
+            head -c 400 Books-release.apk || true
             exit 1
           fi
 
