@@ -1,9 +1,14 @@
 {
-  "version": "1.5.2",
-  "buildNumber": 47,
+  "version": "1.5.3",
+  "buildNumber": 48,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Fixed long-press word lookup to search the exact word you pressed instead of the first word of the paragraph.\n• Home Screen Widget now shows a blurred background of the book cover and opens that book directly when tapped.\n• Cleaner Settings layout: Material UI Theme and Reading Defaults now open dedicated sub-pages like Profile.",
+  "notes": "• Eraser tool in Reader & PDF Reader: tap or drag over any specific line or highlight to remove just that stroke.\n• Built-in Chapter Translate: translate any chapter to English inside the Reader (cached offline).\n• Clearer Google Drive sync errors: shows the exact Google reason instead of bare HTTP 403.",
   "recentReleases": [
+    {
+      "version": "1.5.3",
+      "buildNumber": 48,
+      "notes": "• Eraser tool in Reader & PDF Reader: tap or drag over any specific line or highlight to remove just that stroke.\n• Built-in Chapter Translate: translate any chapter to English inside the Reader (cached offline).\n• Clearer Google Drive sync errors: shows the exact Google reason instead of bare HTTP 403."
+    },
     {
       "version": "1.5.2",
       "buildNumber": 47,
@@ -18,11 +23,6 @@
       "version": "1.5.0",
       "buildNumber": 45,
       "notes": "• Reordered Library tabs to Book-Shelf | Library | Friends (Library centered).\n• Exact word lookup on long-press in the Reader.\n• Smart Update Changelog shows the last 1, 2, or up to 3 pending versions.\n• Natural Read Aloud voices: Voice Picker, Pitch slider, Preview button & sentence pauses."
-    },
-    {
-      "version": "1.4.3",
-      "buildNumber": 44,
-      "notes": "• Word Lookup & Google Translate from any paragraph in the Reader.\n• Share Quote Card: create styled quote images directly from your books.\n• Buddy Read Match card when reading the same book as a friend."
     }
   ]
 }
