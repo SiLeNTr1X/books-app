@@ -1,0 +1,64 @@
+name: Publish APK Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v1.4.2)"
+        required: true
+        type: string
+      title:
+        description: "Release title"
+        required: true
+        type: string
+      notes:
+        description: "Release notes"
+        required: false
+        default: ""
+        type: string
+      drive_file_id:
+        description: "Google Drive file ID for Books-release.apk"
+        required: false
+        default: "1b0xSkfLSLcjmZAEo-EpkoQEVXrbEoXev"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Books-release.apk from Google Drive
+        env:
+          DRIVE_ID: ${{ inputs.drive_file_id }}
+        run: |
+          python3 -m pip install -q gdown
+          gdown "https://drive.google.com/uc?id=${DRIVE_ID}" -O Books-release.apk
+          ls -lh Books-release.apk
+          test -s Books-release.apk
+          SIZE=$(stat -c%s Books-release.apk)
+          if [ "$SIZE" -lt 10000000 ]; then
+            echo "Downloaded file is unexpectedly small (${SIZE} bytes)"
+            exit 1
+          fi
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          TITLE: ${{ inputs.title }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" Books-release.apk --clobber
+            gh release edit "$TAG" --title "$TITLE" --notes "$NOTES" --latest
+          else
+            gh release create "$TAG" Books-release.apk \
+              --title "$TITLE" \
+              --notes "$NOTES" \
+              --latest
+          fi
