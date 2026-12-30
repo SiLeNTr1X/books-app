@@ -1,6 +1,6 @@
 {
-  "version": "1.4.2",
-  "buildNumber": 43,
+  "version": "1.4.3",
+  "buildNumber": 44,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Fixed \"Sign-in was canceled.\" error when connecting Friends after signing in via the seamless Drive profile.\n• Public APK downloads & in-app updates now serve from GitHub Releases."
+  "notes": "• Word Lookup & Google Translate from any paragraph in the Reader.\n• Share Quote Card: create styled quote images directly from your books.\n• Buddy Read Match card when reading the same book as a friend.\n• Recommend this book & share Buddy Read progress in one tap."
 }
