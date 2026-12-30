@@ -6,7 +6,7 @@ A lightweight, distraction-free Android ebook reader built by **Debojit Das**.
 - **Home Page:** https://silentr1x.github.io/books-app/
 - **Privacy Policy:** https://silentr1x.github.io/books-app/privacy.html
 - **Terms of Service:** https://silentr1x.github.io/books-app/terms.html
-- **Latest Android APK (Books - Offline E-Reader v1.5.1):** [Download from GitHub Releases](https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk)
+- **Latest Android APK (Books - Offline E-Reader v1.5.2):** [Download from GitHub Releases](https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk)
 
 ## Features
 - **Supported Formats:** EPUB (`.epub`), TXT (`.txt`), Markdown (`.md`), FictionBook (`.fb2`), and Comic Book Archive (`.cbz`)
