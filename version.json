@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "buildNumber": 42,
+  "version": "1.4.2",
+  "buildNumber": 43,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Beautiful What's New card in the Update popup and after updating.\n• Inside-the-Reader spotlight tour the first time you open a book.\n• Reading Stats & Daily Streak card inside Profile & Sync.\n• Auto-night reader theme (dark mode from 8 PM to 6 AM).\n• Reading Status tags & Library filter chips (Reading, Want to Read, Finished)."
+  "notes": "• Fixed \"Sign-in was canceled.\" error when connecting Friends after signing in via the seamless Drive profile.\n• Public APK downloads & in-app updates now serve from GitHub Releases."
 }
