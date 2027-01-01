@@ -1,13 +1,18 @@
 {
-  "version": "1.5.5",
-  "buildNumber": 50,
+  "version": "1.5.6",
+  "buildNumber": 51,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Unified sleek 16 dp corner curves across the whole app (keeping pills & profile pictures rounded).\n• Full-pill 72 dp floating bottom dock with transparent/frosted glass background, plus matching 72 dp top tab bar.\n• Smart dwell-aware progress sync: quick peeks backward protect Drive, while reading backward for 45s updates all devices.",
+  "notes": "• Bottom floating dock pill is solid again while the background behind it stays transparent.\n• Restored the Import Book & help buttons cleanly above the floating dock.",
   "recentReleases": [
+    {
+      "version": "1.5.6",
+      "buildNumber": 51,
+      "notes": "• Bottom floating dock pill is solid again while the background behind it stays transparent.\n• Restored the Import Book & help buttons cleanly above the floating dock."
+    },
     {
       "version": "1.5.5",
       "buildNumber": 50,
-      "notes": "• Unified sleek 16 dp corner curves across the whole app (keeping pills & profile pictures rounded).\n• Full-pill 72 dp floating bottom dock with transparent/frosted glass background, plus matching 72 dp top tab bar.\n• Smart dwell-aware progress sync: quick peeks backward protect Drive, while reading backward for 45s updates all devices."
+      "notes": "• Unified sleek 16 dp corner curves across the whole app (keeping pills & profile pictures rounded).\n• Full-pill 72 dp floating bottom dock, plus matching 72 dp top tab bar.\n• Smart dwell-aware progress sync: quick peeks backward protect Drive, while reading backward for 45s updates all devices."
     },
     {
       "version": "1.5.4",
@@ -18,11 +23,6 @@
       "version": "1.5.3",
       "buildNumber": 48,
       "notes": "• Eraser tool in Reader & PDF Reader: tap or drag over any specific line or highlight to remove just that stroke.\n• Built-in Chapter Translate: translate any chapter to English inside the Reader (cached offline).\n• Clearer Google Drive sync errors: shows the exact Google reason instead of bare HTTP 403."
-    },
-    {
-      "version": "1.5.2",
-      "buildNumber": 47,
-      "notes": "• Fixed long-press word lookup to search the exact word you pressed instead of the first word of the paragraph.\n• Home Screen Widget now shows a blurred background of the book cover and opens that book directly when tapped.\n• Cleaner Settings layout: Material UI Theme and Reading Defaults now open dedicated sub-pages like Profile."
     }
   ]
 }
