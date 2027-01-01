@@ -1,9 +1,14 @@
 {
-  "version": "1.5.4",
-  "buildNumber": 49,
+  "version": "1.5.5",
+  "buildNumber": 50,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Fixed deleted books, highlights, bookmarks, drawings & shelves coming back on sync using cross-device tombstones.\n• Remove Book now asks: \"This device only\" (keeps Drive backup) or \"Delete everywhere\".\n• Sleeker modern UI: floating bottom dock, 3D book-opening animation, modern theme-matched Book-Shelf spines, slim progress bars & minimal pill tabs/chips.",
+  "notes": "• Unified sleek 16 dp corner curves across the whole app (keeping pills & profile pictures rounded).\n• Full-pill 72 dp floating bottom dock with transparent/frosted glass background, plus matching 72 dp top tab bar.\n• Smart dwell-aware progress sync: quick peeks backward protect Drive, while reading backward for 45s updates all devices.",
   "recentReleases": [
+    {
+      "version": "1.5.5",
+      "buildNumber": 50,
+      "notes": "• Unified sleek 16 dp corner curves across the whole app (keeping pills & profile pictures rounded).\n• Full-pill 72 dp floating bottom dock with transparent/frosted glass background, plus matching 72 dp top tab bar.\n• Smart dwell-aware progress sync: quick peeks backward protect Drive, while reading backward for 45s updates all devices."
+    },
     {
       "version": "1.5.4",
       "buildNumber": 49,
@@ -18,11 +23,6 @@
       "version": "1.5.2",
       "buildNumber": 47,
       "notes": "• Fixed long-press word lookup to search the exact word you pressed instead of the first word of the paragraph.\n• Home Screen Widget now shows a blurred background of the book cover and opens that book directly when tapped.\n• Cleaner Settings layout: Material UI Theme and Reading Defaults now open dedicated sub-pages like Profile."
-    },
-    {
-      "version": "1.5.1",
-      "buildNumber": 46,
-      "notes": "• Built-in PDF Reader (0 MB bloat) matching Books style: themes, Auto-night, Draw & Highlight, bookmarks, pinch-to-zoom & progress sync.\n• Android Home Screen Widget: Continue Reading card with your last book & live progress bar."
     }
   ]
 }
