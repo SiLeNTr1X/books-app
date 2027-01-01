@@ -1,9 +1,14 @@
 {
-  "version": "1.5.7",
-  "buildNumber": 52,
+  "version": "1.5.8",
+  "buildNumber": 53,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• All pages (Explore, Library, and Settings) now stop cleanly at the top edge of the floating dock — nothing scrolls or sits underneath it.\n• Import Book and help buttons sit naturally right above the dock.",
+  "notes": "• Solid floating bottom dock pill with a fully transparent background so long pages scroll smoothly behind it.\n• Automatic bottom dock clearance on Explore, Library, Book-Shelf, Friends & Settings so the last item always stops cleanly above the dock.\n• Import Book and help buttons sit cleanly above the dock.",
   "recentReleases": [
+    {
+      "version": "1.5.8",
+      "buildNumber": 53,
+      "notes": "• Solid floating bottom dock pill with a fully transparent background so long pages scroll smoothly behind it.\n• Automatic bottom dock clearance on Explore, Library, Book-Shelf, Friends & Settings so the last item always stops cleanly above the dock.\n• Import Book and help buttons sit cleanly above the dock."
+    },
     {
       "version": "1.5.7",
       "buildNumber": 52,
@@ -18,11 +23,6 @@
       "version": "1.5.5",
       "buildNumber": 50,
       "notes": "• Unified sleek 16 dp corner curves across the whole app (keeping pills & profile pictures rounded).\n• Full-pill 72 dp floating bottom dock, plus matching 72 dp top tab bar.\n• Smart dwell-aware progress sync: quick peeks backward protect Drive, while reading backward for 45s updates all devices."
-    },
-    {
-      "version": "1.5.4",
-      "buildNumber": 49,
-      "notes": "• Fixed deleted books, highlights, bookmarks, drawings & shelves coming back on sync using cross-device tombstones.\n• Remove Book now asks: \"This device only\" (keeps Drive backup) or \"Delete everywhere\".\n• Sleeker modern UI: floating bottom dock, 3D book-opening animation, modern theme-matched Book-Shelf spines, slim progress bars & minimal pill tabs/chips."
     }
   ]
 }
