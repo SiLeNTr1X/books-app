@@ -1,9 +1,14 @@
 {
-  "version": "1.5.9",
-  "buildNumber": 54,
+  "version": "1.6.0",
+  "buildNumber": 55,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Floating top Book-Shelf · Library · Friends bar now matches the bottom dock: solid pill with a completely transparent background around it.\n• Content scrolls smoothly behind the top bar, and all 3 tabs start cleanly below it.",
+  "notes": "• Reverted the top Book-Shelf · Library · Friends tab bar back to the clean v1.5.8 header layout.\n• Kept the solid floating bottom dock pill with a transparent background and automatic bottom clearance on every screen.",
   "recentReleases": [
+    {
+      "version": "1.6.0",
+      "buildNumber": 55,
+      "notes": "• Reverted the top Book-Shelf · Library · Friends tab bar back to the clean v1.5.8 header layout.\n• Kept the solid floating bottom dock pill with a transparent background and automatic bottom clearance on every screen."
+    },
     {
       "version": "1.5.9",
       "buildNumber": 54,
@@ -18,11 +23,6 @@
       "version": "1.5.7",
       "buildNumber": 52,
       "notes": "• All pages (Explore, Library, and Settings) now stop cleanly at the top edge of the floating dock — nothing scrolls or sits underneath it.\n• Import Book and help buttons sit naturally right above the dock."
-    },
-    {
-      "version": "1.5.6",
-      "buildNumber": 51,
-      "notes": "• Bottom floating dock pill is solid again while the background behind it stays transparent.\n• Restored the Import Book & help buttons cleanly above the floating dock."
     }
   ]
 }
