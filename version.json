@@ -1,9 +1,14 @@
 {
-  "version": "1.5.6",
-  "buildNumber": 51,
+  "version": "1.5.7",
+  "buildNumber": 52,
   "apkUrl": "https://github.com/SiLeNTr1X/books-app/releases/latest/download/Books-release.apk",
-  "notes": "• Bottom floating dock pill is solid again while the background behind it stays transparent.\n• Restored the Import Book & help buttons cleanly above the floating dock.",
+  "notes": "• All pages (Explore, Library, and Settings) now stop cleanly at the top edge of the floating dock — nothing scrolls or sits underneath it.\n• Import Book and help buttons sit naturally right above the dock.",
   "recentReleases": [
+    {
+      "version": "1.5.7",
+      "buildNumber": 52,
+      "notes": "• All pages (Explore, Library, and Settings) now stop cleanly at the top edge of the floating dock — nothing scrolls or sits underneath it.\n• Import Book and help buttons sit naturally right above the dock."
+    },
     {
       "version": "1.5.6",
       "buildNumber": 51,
@@ -18,11 +23,6 @@
       "version": "1.5.4",
       "buildNumber": 49,
       "notes": "• Fixed deleted books, highlights, bookmarks, drawings & shelves coming back on sync using cross-device tombstones.\n• Remove Book now asks: \"This device only\" (keeps Drive backup) or \"Delete everywhere\".\n• Sleeker modern UI: floating bottom dock, 3D book-opening animation, modern theme-matched Book-Shelf spines, slim progress bars & minimal pill tabs/chips."
-    },
-    {
-      "version": "1.5.3",
-      "buildNumber": 48,
-      "notes": "• Eraser tool in Reader & PDF Reader: tap or drag over any specific line or highlight to remove just that stroke.\n• Built-in Chapter Translate: translate any chapter to English inside the Reader (cached offline).\n• Clearer Google Drive sync errors: shows the exact Google reason instead of bare HTTP 403."
     }
   ]
 }
